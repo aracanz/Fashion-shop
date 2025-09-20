@@ -1,3 +1,7 @@
 .com.google.Chrome.*
 .Fonts/
 .com.google.Chrome.*
+.com.google.Chrome.*
+*.mp4
+*.mp3
+*.zip
